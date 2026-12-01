@@ -1,4 +1,5 @@
-import { Download, FileText, FileArchive, File } from "lucide-react";
+import { Download, FileText, FileArchive, File, Award } from "lucide-react";
+import PresenterCertificatesModal from "./PresenterCertificatesModal";
 
 const Downloads = () => {
   const downloadCategories = [
@@ -105,6 +106,40 @@ const Downloads = () => {
             Access all the necessary templates, guidelines, and documents for
             ICACS 2026
           </p>
+        </div>
+
+        {/* Presenter Certificates */}
+        <div className="mb-12">
+          <div className="mb-6">
+            <h2 className="text-3xl font-bold text-gray-800 border-b-4 border-blue-600 inline-block pb-2">
+              Presenter Certificates
+            </h2>
+            <p className="text-gray-600 mt-2">
+              Search for your name and download your official ICACS 2026
+              presenter certificate
+            </p>
+          </div>
+
+          <div className="bg-white rounded-lg shadow-md border-l-4 border-[#1869b4] hover:shadow-lg transition-shadow duration-300 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-start space-x-4">
+              <div className="flex-shrink-0 mt-1">
+                <Award className="w-6 h-6 text-[#1869b4]" />
+              </div>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800 mb-1">
+                  Presenter Certificates
+                </h3>
+                <p className="text-sm text-gray-600">
+                  Browse the full presenter list and download individual
+                  certificates
+                </p>
+              </div>
+            </div>
+
+            <PresenterCertificatesModal
+              triggerClassName="animate-glow-pulse inline-flex items-center gap-2 bg-[#1869b4] hover:bg-[#145a96] text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
+            />
+          </div>
         </div>
 
         {/* Download Categories */}

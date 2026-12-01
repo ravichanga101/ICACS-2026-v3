@@ -4,6 +4,7 @@ import Link from "next/link";
 import { CalendarDays } from "lucide-react";
 import { useEffect, useState } from "react";
 import AcceptedPapersModal from "./AcceptedPapersModal";
+import PresenterCertificatesModal from "./PresenterCertificatesModal";
 
 const submissionPortalUrl = "https://cmt3.research.microsoft.com/SICACS2026";
 
@@ -75,9 +76,13 @@ export default function Hero() {
                 Submit Paper
               </a> */}
               <AcceptedPapersModal />
+              <PresenterCertificatesModal
+                badge="New"
+                triggerClassName="animate-glow-pulse group inline-flex items-center gap-2 bg-gradient-to-r from-[#1869b4] to-[#0d3e6b] hover:from-[#145a96] hover:to-[#0a3156] text-white font-semibold py-2.5 px-5 md:px-6 rounded-full shadow-lg hover:shadow-2xl ring-2 ring-white/40 hover:ring-white/70 transition-all duration-300 hover:-translate-y-1 text-sm md:text-base"
+              />
               <Link
                 href="/schedules"
-                className="schedule-running-border inline-flex items-center gap-2 px-5 py-2 font-medium text-white text-sm shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:px-6 md:text-base"
+                className="bg-[#1869b4] hover:bg-[#145a96] inline-flex items-center gap-2 px-5 py-2 font-medium text-white text-sm shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:px-6 md:text-base rounded-md"
               >
                 <CalendarDays className="h-4 w-4" aria-hidden="true" />
                 Schedules

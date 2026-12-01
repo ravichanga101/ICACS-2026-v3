@@ -40,7 +40,7 @@ export default function AcceptedPapersModal() {
       <button
         type="button"
         onClick={() => setIsOpen(true)}
-        className="animate-blink bg-[#fd7e14] hover:bg-orange-600 text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
+        className="bg-[#fd7e14] hover:bg-orange-600 text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
       >
         Accepted Research Papers
       </button>

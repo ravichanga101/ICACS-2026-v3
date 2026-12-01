@@ -56,83 +56,20 @@ body {
   animation-fill-mode: forwards;
 }
 
-/* Blinking attention animation for the accepted papers button */
-@keyframes blink {
+/* Soft white glow-ring pulse for the Presenter Certificates button,
+   designed to read well on both the orange and blue gradients it's used with. */
+@keyframes glow-pulse {
   0%,
   100% {
-    opacity: 1;
-    box-shadow: 0 0 0 0 rgba(253, 126, 20, 0.6);
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.55);
   }
   50% {
-    opacity: 0.75;
-    box-shadow: 0 0 0 8px rgba(253, 126, 20, 0);
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
   }
 }
 
-.animate-blink {
-  animation: blink 1.4s ease-in-out infinite;
-}
-
-/* Running (rotating) border for the Schedule highlight links */
-@keyframes schedule-border-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.schedule-running-border {
-  --sr-bg: #0f766e;
-  --sr-bg-hover: #115e59;
-  --sr-glow: #fd7e14;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border-radius: 0.375rem;
-}
-
-.schedule-running-border::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 260px;
-  height: 260px;
-  margin: -130px 0 0 -130px;
-  background: conic-gradient(
-    from 0deg,
-    transparent 0deg 250deg,
-    var(--sr-glow) 300deg,
-    #ffffff 340deg,
-    transparent 360deg
-  );
-  animation: schedule-border-spin 2.5s linear infinite;
-  z-index: -2;
-}
-
-.schedule-running-border::after {
-  content: "";
-  position: absolute;
-  inset: 2px;
-  border-radius: inherit;
-  background: var(--sr-bg);
-  z-index: -1;
-  transition: background-color 0.3s ease;
-}
-
-.schedule-running-border:hover::after {
-  background: var(--sr-bg-hover);
-}
-
-.schedule-running-border--light {
-  --sr-bg: #fff7ed;
-  --sr-bg-hover: #ffedd5;
-  --sr-glow: #fd7e14;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .schedule-running-border::before {
-    animation: none;
-  }
+.animate-glow-pulse {
+  animation: glow-pulse 1.8s ease-in-out infinite;
 }
 
 /* Superscript styling for dates */

@@ -160,7 +160,7 @@ export default function Header() {
           </Link>
           <Link
             href="/schedules"
-            className="schedule-running-border schedule-running-border--light text-[#fd7e14] hover:text-orange-700 font-semibold px-3 py-2 rounded-md transition"
+            className="text-[#1869b4] hover:text-[#fd7e14] font-medium px-3 py-2 rounded-md hover:bg-gray-50 transition"
           >
             Schedule
           </Link>
@@ -277,7 +277,7 @@ export default function Header() {
               </Link>
               <Link
                 href="/schedules"
-                className="schedule-running-border schedule-running-border--light py-2 px-3 font-semibold text-[#fd7e14] border-b border-gray-100"
+                className="py-2 font-medium text-[#1869b4] hover:text-[#fd7e14] border-b border-gray-100"
                 onClick={handleMobileLinkClick}
               >
                 Schedule
