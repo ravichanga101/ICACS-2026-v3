@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "paperId": 73,
+    "name": "Harsh Patel (Paper ID: 73)",
+    "file": "/assets/files/Registration_Receipts_2026/73.pdf"
+  },
+  {
+    "id": 2,
+    "paperId": 141,
+    "name": "Jacobus van Deventer (Paper ID: 141)",
+    "file": "/assets/files/Registration_Receipts_2026/141.pdf"
+  },
+  {
+    "id": 3,
+    "paperId": 142,
+    "name": "Jacobus van Deventer (Paper ID: 142)",
+    "file": "/assets/files/Registration_Receipts_2026/142.pdf"
+  },
+  {
+    "id": 4,
+    "paperId": 155,
+    "name": "Ashishkumar Gor (Paper ID: 155)",
+    "file": "/assets/files/Registration_Receipts_2026/155.pdf"
+  },
+  {
+    "id": 5,
+    "paperId": 179,
+    "name": "Pratima Shah (Paper ID: 179)",
+    "file": "/assets/files/Registration_Receipts_2026/179.pdf"
+  },
+  {
+    "id": 6,
+    "paperId": 188,
+    "name": "Monika Chauhan (Paper ID: 188)",
+    "file": "/assets/files/Registration_Receipts_2026/188.pdf"
+  },
+  {
+    "id": 7,
+    "paperId": 219,
+    "name": "Meet Kamlesh Raval (Paper ID: 219)",
+    "file": "/assets/files/Registration_Receipts_2026/219.pdf"
+  },
+  {
+    "id": 8,
+    "paperId": 278,
+    "name": "Nirpex Patel (Paper ID: 278)",
+    "file": "/assets/files/Registration_Receipts_2026/278.pdf"
+  },
+  {
+    "id": 9,
+    "paperId": 338,
+    "name": "Boopathy S. (Paper ID: 338)",
+    "file": "/assets/files/Registration_Receipts_2026/338.pdf"
+  },
+  {
+    "id": 10,
+    "paperId": 340,
+    "name": "Riddhi Doshi (Paper ID: 340)",
+    "file": "/assets/files/Registration_Receipts_2026/340.pdf"
+  },
+  {
+    "id": 11,
+    "paperId": 348,
+    "name": "Monica S (Paper ID: 348)",
+    "file": "/assets/files/Registration_Receipts_2026/348.pdf"
+  },
+  {
+    "id": 12,
+    "paperId": 353,
+    "name": "Bhailal Limbasiya (Paper ID: 353)",
+    "file": "/assets/files/Registration_Receipts_2026/353.pdf"
+  },
+  {
+    "id": 13,
+    "paperId": 358,
+    "name": "Amrutha S (Paper ID: 358)",
+    "file": "/assets/files/Registration_Receipts_2026/358.pdf"
+  },
+  {
+    "id": 14,
+    "paperId": 363,
+    "name": "Bhavika Gambhava (Paper ID: 363)",
+    "file": "/assets/files/Registration_Receipts_2026/363.pdf"
+  },
+  {
+    "id": 15,
+    "paperId": 409,
+    "name": "Yogesh Kushwah (Paper ID: 409)",
+    "file": "/assets/files/Registration_Receipts_2026/409.pdf"
+  },
+  {
+    "id": 16,
+    "paperId": 422,
+    "name": "Waleed Raza (Paper ID: 422)",
+    "file": "/assets/files/Registration_Receipts_2026/422.pdf"
+  },
+  {
+    "id": 17,
+    "paperId": 425,
+    "name": "SANJAY BHALGAMA (Paper ID: 425)",
+    "file": "/assets/files/Registration_Receipts_2026/425.pdf"
+  },
+  {
+    "id": 18,
+    "paperId": 430,
+    "name": "Narendrasinh Limbad (Paper ID: 430)",
+    "file": "/assets/files/Registration_Receipts_2026/430.pdf"
+  },
+  {
+    "id": 19,
+    "paperId": 453,
+    "name": "Shaktisinh Parmar (Paper ID: 453)",
+    "file": "/assets/files/Registration_Receipts_2026/453.pdf"
+  },
+  {
+    "id": 20,
+    "paperId": 467,
+    "name": "Riddhi Doshi (Paper ID: 467)",
+    "file": "/assets/files/Registration_Receipts_2026/467.pdf"
+  },
+  {
+    "id": 21,
+    "paperId": 484,
+    "name": "Mitesh Vyas (Paper ID: 484)",
+    "file": "/assets/files/Registration_Receipts_2026/484.pdf"
+  },
+  {
+    "id": 22,
+    "paperId": 499,
+    "name": "Rahul More (Paper ID: 499)",
+    "file": "/assets/files/Registration_Receipts_2026/499.pdf"
+  },
+  {
+    "id": 23,
+    "paperId": 501,
+    "name": "Rahul More (Paper ID: 501)",
+    "file": "/assets/files/Registration_Receipts_2026/501.pdf"
+  },
+  {
+    "id": 24,
+    "paperId": 502,
+    "name": "Rahul More (Paper ID: 502)",
+    "file": "/assets/files/Registration_Receipts_2026/502.pdf"
+  },
+  {
+    "id": 25,
+    "paperId": 503,
+    "name": "Rahul More (Paper ID: 503)",
+    "file": "/assets/files/Registration_Receipts_2026/503.pdf"
+  },
+  {
+    "id": 26,
+    "paperId": 510,
+    "name": "Bhoomi Bangoria (Paper ID: 510)",
+    "file": "/assets/files/Registration_Receipts_2026/510.pdf"
+  },
+  {
+    "id": 27,
+    "paperId": 512,
+    "name": "Indrajeet Kumar (Paper ID: 512)",
+    "file": "/assets/files/Registration_Receipts_2026/512.pdf"
+  },
+  {
+    "id": 28,
+    "paperId": 513,
+    "name": "Vaghela Rajdipsinh Dhirubhai (Paper ID: 513)",
+    "file": "/assets/files/Registration_Receipts_2026/513.pdf"
+  },
+  {
+    "id": 29,
+    "paperId": 520,
+    "name": "Yasir Abdullah R (Paper ID: 520)",
+    "file": "/assets/files/Registration_Receipts_2026/520.pdf"
+  },
+  {
+    "id": 30,
+    "paperId": 571,
+    "name": "Manikandan Chinnusami (Paper ID: 571)",
+    "file": "/assets/files/Registration_Receipts_2026/571.pdf"
+  },
+  {
+    "id": 31,
+    "paperId": 577,
+    "name": "Neha Minocha (Paper ID: 577)",
+    "file": "/assets/files/Registration_Receipts_2026/577.pdf"
+  },
+  {
+    "id": 32,
+    "paperId": 582,
+    "name": "Zarana Gajjar (Paper ID: 582)",
+    "file": "/assets/files/Registration_Receipts_2026/582.pdf"
+  },
+  {
+    "id": 33,
+    "paperId": 585,
+    "name": "Amit Choksi (Paper ID: 585)",
+    "file": "/assets/files/Registration_Receipts_2026/585.pdf"
+  },
+  {
+    "id": 34,
+    "paperId": 586,
+    "name": "Mredula Pyarelal KP (Paper ID: 586)",
+    "file": "/assets/files/Registration_Receipts_2026/586.pdf"
+  },
+  {
+    "id": 35,
+    "paperId": 596,
+    "name": "Ani Grigoryan (Paper ID: 596)",
+    "file": "/assets/files/Registration_Receipts_2026/596.pdf"
+  },
+  {
+    "id": 36,
+    "paperId": 599,
+    "name": "Roshan Jathanna (Paper ID: 599)",
+    "file": "/assets/files/Registration_Receipts_2026/599.pdf"
+  },
+  {
+    "id": 37,
+    "paperId": 600,
+    "name": "Bela Shrimali (Paper ID: 600)",
+    "file": "/assets/files/Registration_Receipts_2026/600.pdf"
+  },
+  {
+    "id": 38,
+    "paperId": 617,
+    "name": "Dharmishtha Makwana (Paper ID: 617)",
+    "file": "/assets/files/Registration_Receipts_2026/617.pdf"
+  },
+  {
+    "id": 39,
+    "paperId": 638,
+    "name": "Drashti soni (Paper ID: 638)",
+    "file": "/assets/files/Registration_Receipts_2026/638.pdf"
+  },
+  {
+    "id": 40,
+    "paperId": 640,
+    "name": "Rupal Kapdi (Paper ID: 640)",
+    "file": "/assets/files/Registration_Receipts_2026/640.pdf"
+  },
+  {
+    "id": 41,
+    "paperId": 652,
+    "name": "Tarjni Vyas (Paper ID: 652)",
+    "file": "/assets/files/Registration_Receipts_2026/652.pdf"
+  },
+  {
+    "id": 42,
+    "paperId": 658,
+    "name": "Chandni Upadhyaya (Paper ID: 658)",
+    "file": "/assets/files/Registration_Receipts_2026/658.pdf"
+  },
+  {
+    "id": 43,
+    "paperId": 660,
+    "name": "Dev Pathak (Paper ID: 660)",
+    "file": "/assets/files/Registration_Receipts_2026/660.pdf"
+  },
+  {
+    "id": 44,
+    "paperId": 663,
+    "name": "Dr.Sundaresh Kumarasamy (Paper ID: 663)",
+    "file": "/assets/files/Registration_Receipts_2026/663.pdf"
+  },
+  {
+    "id": 45,
+    "paperId": 693,
+    "name": "Bhaskar Pandya (Paper ID: 693)",
+    "file": "/assets/files/Registration_Receipts_2026/693.pdf"
+  }
+]

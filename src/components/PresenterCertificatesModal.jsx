@@ -2,14 +2,23 @@
 
 import { useEffect, useMemo, useState, useCallback } from "react";
 import { createPortal } from "react-dom";
-import { X, Search, Download, Award } from "lucide-react";
+import { X, Search, Download, Award, Receipt } from "lucide-react";
 import presenterCertificates from "../data/presenterCertificates.json";
 
+const ICONS = { Award, Receipt };
+
 export default function PresenterCertificatesModal({
+  certificates = presenterCertificates,
+  role = "Presenter",
   triggerClassName = "animate-glow-pulse inline-flex items-center gap-2 bg-[#fd7e14] hover:bg-orange-600 text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base",
-  triggerLabel = "Presenter Certificates",
+  triggerLabel = `${role} Certificates`,
   badge = null,
+  iconName = "Award",
+  itemLabel = "Certificate",
+  modalTitle = `${role} Certificates - ICACS 2026`,
+  modalSubtitle = "Find your name below and download your certificate",
 }) {
+  const Icon = ICONS[iconName] || Award;
   const [isOpen, setIsOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [query, setQuery] = useState("");
@@ -46,11 +55,11 @@ export default function PresenterCertificatesModal({
 
   const filteredPresenters = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
-    if (!normalizedQuery) return presenterCertificates;
-    return presenterCertificates.filter((presenter) =>
+    if (!normalizedQuery) return certificates;
+    return certificates.filter((presenter) =>
       presenter.name.toLowerCase().includes(normalizedQuery)
     );
-  }, [query]);
+  }, [query, certificates]);
 
   return (
     <>
@@ -62,7 +71,7 @@ export default function PresenterCertificatesModal({
           className={triggerClassName}
         >
           <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/20">
-            <Award className="w-3.5 h-3.5" aria-hidden="true" />
+            <Icon className="w-3.5 h-3.5" aria-hidden="true" />
           </span>
           {triggerLabel}
         </button>
@@ -83,7 +92,7 @@ export default function PresenterCertificatesModal({
             className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 backdrop-blur-sm p-0 sm:p-6 animate-fadeIn"
             role="dialog"
             aria-modal="true"
-            aria-labelledby="presenter-certificates-title"
+            aria-labelledby="certificates-title"
             onClick={(e) => {
               if (e.target === e.currentTarget) closeModal();
             }}
@@ -93,23 +102,23 @@ export default function PresenterCertificatesModal({
               <div className="flex items-center justify-between gap-4 px-4 sm:px-6 py-4 sm:py-5 border-b border-gray-200 bg-gradient-to-r from-[#1869b4] to-[#0d3e6b]">
                 <div className="flex items-center gap-3 min-w-0">
                   <span className="hidden sm:flex flex-shrink-0 items-center justify-center w-10 h-10 rounded-full bg-white/15">
-                    <Award className="w-5 h-5 text-white" aria-hidden="true" />
+                    <Icon className="w-5 h-5 text-white" aria-hidden="true" />
                   </span>
                   <div className="min-w-0">
                     <h2
-                      id="presenter-certificates-title"
+                      id="certificates-title"
                       className="text-sm sm:text-xl font-bold text-white leading-tight truncate"
                     >
-                      Presenter Certificates - ICACS 2026
+                      {modalTitle}
                     </h2>
                     <p className="hidden sm:block text-xs text-white/70 mt-0.5">
-                      Find your name below and download your certificate
+                      {modalSubtitle}
                     </p>
                   </div>
                 </div>
                 <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
                   <span className="hidden sm:inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white whitespace-nowrap">
-                    {presenterCertificates.length} Presenters
+                    {certificates.length} {role}s
                   </span>
                   <button
                     type="button"
@@ -131,8 +140,8 @@ export default function PresenterCertificatesModal({
                     type="text"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
-                    placeholder="Search by presenter name..."
-                    aria-label="Search by presenter name"
+                    placeholder={`Search by ${role.toLowerCase()} name...`}
+                    aria-label={`Search by ${role.toLowerCase()} name`}
                     className="w-full pl-10 pr-9 py-2.5 text-sm border border-gray-300 rounded-full bg-white focus:outline-none focus:ring-2 focus:ring-[#1869b4] focus:border-transparent transition-shadow"
                   />
                   {query && (
@@ -156,7 +165,7 @@ export default function PresenterCertificatesModal({
                       <Search className="w-5 h-5 text-gray-400" />
                     </span>
                     <p className="text-gray-500">
-                      No presenter found matching &ldquo;{query}&rdquo;.
+                      No {role.toLowerCase()} found matching &ldquo;{query}&rdquo;.
                     </p>
                   </div>
                 ) : (
@@ -196,10 +205,10 @@ export default function PresenterCertificatesModal({
                             Sr. No.
                           </th>
                           <th className="px-3 sm:px-4 py-3 text-left font-semibold text-gray-700 border-b border-gray-200 min-w-[280px]">
-                            Presenter Name
+                            {role} Name
                           </th>
                           <th className="px-3 sm:px-4 py-3 text-left font-semibold text-gray-700 border-b border-gray-200 whitespace-nowrap">
-                            Certificate
+                            {itemLabel}
                           </th>
                         </tr>
                       </thead>
@@ -239,7 +248,7 @@ export default function PresenterCertificatesModal({
               <div className="px-4 sm:px-6 py-3 border-t border-gray-200 bg-gray-50 text-xs sm:text-sm text-gray-600 flex items-center justify-between flex-wrap gap-2">
                 <span>
                   Showing {filteredPresenters.length} of{" "}
-                  {presenterCertificates.length} presenters
+                  {certificates.length} {role.toLowerCase()}s
                 </span>
                 <span className="hidden sm:inline">
                   Press{" "}

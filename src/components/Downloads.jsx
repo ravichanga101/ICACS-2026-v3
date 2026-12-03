@@ -1,5 +1,7 @@
-import { Download, FileText, FileArchive, File, Award } from "lucide-react";
+import { Download, FileText, FileArchive, File, Award, Receipt } from "lucide-react";
 import PresenterCertificatesModal from "./PresenterCertificatesModal";
+import participantCertificates from "../data/participantCertificates.json";
+import registrationReceipts from "../data/registrationReceipts.json";
 
 const Downloads = () => {
   const downloadCategories = [
@@ -137,6 +139,71 @@ const Downloads = () => {
             </div>
 
             <PresenterCertificatesModal
+              triggerClassName="animate-glow-pulse inline-flex items-center gap-2 bg-[#1869b4] hover:bg-[#145a96] text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
+            />
+          </div>
+
+          <div className="mt-4 bg-white rounded-lg shadow-md border-l-4 border-[#1869b4] hover:shadow-lg transition-shadow duration-300 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-start space-x-4">
+              <div className="flex-shrink-0 mt-1">
+                <Award className="w-6 h-6 text-[#1869b4]" />
+              </div>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800 mb-1">
+                  Participation Certificates
+                </h3>
+                <p className="text-sm text-gray-600">
+                  Browse the full participant list and download individual
+                  certificates
+                </p>
+              </div>
+            </div>
+
+            <PresenterCertificatesModal
+              certificates={participantCertificates}
+              role="Participant"
+              triggerLabel="Participation Certificates"
+              triggerClassName="animate-glow-pulse inline-flex items-center gap-2 bg-[#1869b4] hover:bg-[#145a96] text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
+            />
+          </div>
+        </div>
+
+        {/* Registration Payment Receipts */}
+        <div id="registration-payment-receipts" className="mb-12 scroll-mt-24">
+          <div className="mb-6">
+            <h2 className="text-3xl font-bold text-gray-800 border-b-4 border-blue-600 inline-block pb-2">
+              Registration Payment Receipts
+            </h2>
+            <p className="text-gray-600 mt-2">
+              Search by author name or paper ID and download your official
+              ICACS 2026 registration payment receipt
+            </p>
+          </div>
+
+          <div className="bg-white rounded-lg shadow-md border-l-4 border-[#1869b4] hover:shadow-lg transition-shadow duration-300 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-start space-x-4">
+              <div className="flex-shrink-0 mt-1">
+                <Receipt className="w-6 h-6 text-[#1869b4]" />
+              </div>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800 mb-1">
+                  Registration Payment Receipts
+                </h3>
+                <p className="text-sm text-gray-600">
+                  Browse by author name or paper ID and download your
+                  registration payment receipt
+                </p>
+              </div>
+            </div>
+
+            <PresenterCertificatesModal
+              certificates={registrationReceipts}
+              role="Registration"
+              iconName="Receipt"
+              itemLabel="Receipt"
+              triggerLabel="Registration Receipts"
+              modalTitle="Registration Payment Receipts - ICACS 2026"
+              modalSubtitle="Find your name or paper ID below and download your registration payment receipt"
               triggerClassName="animate-glow-pulse inline-flex items-center gap-2 bg-[#1869b4] hover:bg-[#145a96] text-white font-medium py-2 px-5 md:px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 text-sm md:text-base"
             />
           </div>

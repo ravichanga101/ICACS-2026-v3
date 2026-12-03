@@ -5,6 +5,8 @@ import { CalendarDays } from "lucide-react";
 import { useEffect, useState } from "react";
 import AcceptedPapersModal from "./AcceptedPapersModal";
 import PresenterCertificatesModal from "./PresenterCertificatesModal";
+import participantCertificates from "../data/participantCertificates.json";
+import registrationReceipts from "../data/registrationReceipts.json";
 
 const submissionPortalUrl = "https://cmt3.research.microsoft.com/SICACS2026";
 
@@ -75,18 +77,36 @@ export default function Hero() {
               >
                 Submit Paper
               </a> */}
-              <AcceptedPapersModal />
+              {/* <AcceptedPapersModal /> */}
               <PresenterCertificatesModal
                 badge="New"
                 triggerClassName="animate-glow-pulse group inline-flex items-center gap-2 bg-gradient-to-r from-[#1869b4] to-[#0d3e6b] hover:from-[#145a96] hover:to-[#0a3156] text-white font-semibold py-2.5 px-5 md:px-6 rounded-full shadow-lg hover:shadow-2xl ring-2 ring-white/40 hover:ring-white/70 transition-all duration-300 hover:-translate-y-1 text-sm md:text-base"
               />
-              <Link
+              <PresenterCertificatesModal
+                badge="New"
+                certificates={participantCertificates}
+                role="Participant"
+                triggerLabel="Participation Certificates"
+                triggerClassName="animate-glow-pulse group inline-flex items-center gap-2 bg-gradient-to-r from-[#1869b4] to-[#0d3e6b] hover:from-[#145a96] hover:to-[#0a3156] text-white font-semibold py-2.5 px-5 md:px-6 rounded-full shadow-lg hover:shadow-2xl ring-2 ring-white/40 hover:ring-white/70 transition-all duration-300 hover:-translate-y-1 text-sm md:text-base"
+              />
+              <PresenterCertificatesModal
+                badge="New"
+                certificates={registrationReceipts}
+                role="Registration"
+                iconName="Receipt"
+                itemLabel="Receipt"
+                triggerLabel="Registration Payment Receipts"
+                modalTitle="Registration Payment Receipts - ICACS 2026"
+                modalSubtitle="Find your name or paper ID below and download your registration payment receipt"
+                triggerClassName="animate-glow-pulse group inline-flex items-center gap-2 bg-gradient-to-r from-[#1869b4] to-[#0d3e6b] hover:from-[#145a96] hover:to-[#0a3156] text-white font-semibold py-2.5 px-5 md:px-6 rounded-full shadow-lg hover:shadow-2xl ring-2 ring-white/40 hover:ring-white/70 transition-all duration-300 hover:-translate-y-1 text-sm md:text-base"
+              />
+              {/* <Link
                 href="/schedules"
                 className="bg-[#1869b4] hover:bg-[#145a96] inline-flex items-center gap-2 px-5 py-2 font-medium text-white text-sm shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:px-6 md:text-base rounded-md"
               >
                 <CalendarDays className="h-4 w-4" aria-hidden="true" />
                 Schedules
-              </Link>
+              </Link> */}
             </div>
 
             <div className="mt-6 pt-4 border-t border-gray-200/70 animate-fadeIn animation-delay-500">
